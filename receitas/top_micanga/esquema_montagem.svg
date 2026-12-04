@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="820" viewBox="0 0 1120 820">
+  <defs>
+    <style>
+      .title { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #232527; }
+      .subtitle { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 12px; fill: #5E646B; }
+      .sec { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #232527; letter-spacing: 0.4px; }
+      .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 11.5px; font-weight: 700; fill: #2B2D2F; }
+      .lbl-sm { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 10.5px; fill: #4A5056; }
+      .dim { font-family: "DejaVu Sans Mono", monospace; font-size: 11px; font-weight: 700; fill: #374151; }
+      .code { font-family: "DejaVu Sans Mono", monospace; font-size: 11px; font-weight: 700; fill: #1F2937; }
+      .footer { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 10.5px; fill: #6C727A; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#4B5563"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1F7A4C"/>
+    </marker>
+  </defs>
+
+  <!-- Fundo e Cabeçalho -->
+  <rect width="1120" height="820" fill="#FDFCF9"/>
+  <rect x="0" y="0" width="1120" height="72" fill="#F4F1EA"/>
+  <line x1="0" y1="72" x2="1120" y2="72" stroke="#DFD9CC" stroke-width="1"/>
+  <text x="26" y="33" class="title">Esquema de Montagem e Pontos de Miçangas — Top Borboleta (Tamanho P)</text>
+  <text x="26" y="54" class="subtitle">Croqui técnico proporcional • Círculo Charme (Tex 378) + agulha 2.5 mm • Bojo arredondado (sem cone) • 39 ilhós prontos</text>
+
+  <!-- ==================== PAINEL SUPERIOR: CROQUI PLANO MONTADO ==================== -->
+  <rect x="24" y="88" width="1072" height="432" rx="8" fill="#FAF8F3" stroke="#E2DCD0" stroke-width="1"/>
+  <text x="42" y="112" class="sec">1. VISTA PLANIFICADA DAS 5 PARTES (DIMENSÕES ALVO — TAMANHO P)</text>
+
+  <!-- Alças Azuis (Parte 5) saindo dos vértices superiores externos dos bojos -->
+  <!-- Alça Esquerda -->
+  <path d="M 326 214 C 318 158, 344 134, 378 140 C 398 144, 412 162, 420 176" fill="none" stroke="#1E56A0" stroke-width="7" stroke-linecap="round"/>
+  <path d="M 326 214 C 318 158, 344 134, 378 140 C 398 144, 412 162, 420 176" fill="none" stroke="#3B7DD8" stroke-width="2" stroke-dasharray="4,3"/>
+  <!-- Miçangas na alça esquerda -->
+  <circle cx="325" cy="200" r="4.5" fill="#1E56A0" stroke="#123666" stroke-width="1"/>
+  <circle cx="324" cy="190" r="4.5" fill="#238B45" stroke="#14532D" stroke-width="1"/>
+  <circle cx="325" cy="180" r="4.5" fill="#F2C200" stroke="#A67C00" stroke-width="1"/>
+  <circle cx="328" cy="170" r="4.5" fill="#F5F5F0" stroke="#9CA3AF" stroke-width="1"/>
+  <!-- Ponta livre alça esquerda com miçangas -->
+  <circle cx="420" cy="176" r="4" fill="#F5F5F0" stroke="#9CA3AF" stroke-width="1"/>
+  <circle cx="424" cy="183" r="4" fill="#238B45" stroke="#14532D" stroke-width="1"/>
+  <circle cx="428" cy="190" r="4" fill="#F2C200" stroke="#A67C00" stroke-width="1"/>
+
+  <!-- Alça Direita -->
+  <path d="M 794 214 C 802 158, 776 134, 742 140 C 722 144, 708 162, 700 176" fill="none" stroke="#1E56A0" stroke-width="7" stroke-linecap="round"/>
+  <path d="M 794 214 C 802 158, 776 134, 742 140 C 722 144, 708 162, 700 176" fill="none" stroke="#3B7DD8" stroke-width="2" stroke-dasharray="4,3"/>
+  <circle cx="795" cy="200" r="4.5" fill="#1E56A0" stroke="#123666" stroke-width="1"/>
+  <circle cx="796" cy="190" r="4.5" fill="#238B45" stroke="#14532D" stroke-width="1"/>
+  <circle cx="795" cy="180" r="4.5" fill="#F2C200" stroke="#A67C00" stroke-width="1"/>
+  <circle cx="792" cy="170" r="4.5" fill="#F5F5F0" stroke="#9CA3AF" stroke-width="1"/>
+  <circle cx="700" cy="176" r="4" fill="#F5F5F0" stroke="#9CA3AF" stroke-width="1"/>
+  <circle cx="696" cy="183" r="4" fill="#238B45" stroke="#14532D" stroke-width="1"/>
+  <circle cx="692" cy="190" r="4" fill="#F2C200" stroke="#A67C00" stroke-width="1"/>
+
+  <!-- Parte 4 Esquerda: Aba Lateral + Tira das Costas -->
+  <polygon points="326,214 326,384 182,316 182,282" fill="#FDE68A" stroke="#B88000" stroke-width="2"/>
+  <rect x="70" y="282" width="112" height="34" rx="4" fill="#FEF3C7" stroke="#B88000" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <text x="242" y="296" class="lbl" text-anchor="middle">Parte 4 (Aba)</text>
+  <text x="242" y="311" class="lbl-sm" text-anchor="middle">30 → 6 sts</text>
+  <text x="126" y="296" class="lbl-sm" text-anchor="middle">Tira (6 dc)</text>
+  <text x="126" y="310" class="dim" text-anchor="middle">28 cm</text>
+
+  <!-- Parte 4 Direita: Aba Lateral + Tira das Costas -->
+  <polygon points="794,214 794,384 938,316 938,282" fill="#FDE68A" stroke="#B88000" stroke-width="2"/>
+  <rect x="938" y="282" width="112" height="34" rx="4" fill="#FEF3C7" stroke="#B88000" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <text x="866" y="296" class="lbl" text-anchor="middle">Parte 4 (Aba)</text>
+  <text x="866" y="311" class="lbl-sm" text-anchor="middle">30 → 6 sts</text>
+  <text x="994" y="296" class="lbl-sm" text-anchor="middle">Tira (6 dc)</text>
+  <text x="994" y="310" class="dim" text-anchor="middle">28 cm</text>
+
+  <!-- Parte 1 Esquerda: Bojo Horizontal Amarelo -->
+  <polygon points="326,214 548,284 548,314 326,384" fill="#FACC15" stroke="#A67400" stroke-width="2.4"/>
+  <!-- Linha dos 8 ilhós centrais do bojo esquerdo -->
+  <line x1="336" y1="299" x2="540" y2="299" stroke="#9A6B00" stroke-width="1.4" stroke-dasharray="4,5"/>
+  <circle cx="430" cy="299" r="2.6" fill="#FDFCF9" stroke="#9A6B00" stroke-width="1.2"/>
+  <circle cx="445" cy="299" r="2.6" fill="#FDFCF9" stroke="#9A6B00" stroke-width="1.2"/>
+  <circle cx="460" cy="299" r="2.6" fill="#FDFCF9" stroke="#9A6B00" stroke-width="1.2"/>
+  <circle cx="475" cy="299" r="2.6" fill="#FDFCF9" stroke="#9A6B00" stroke-width="1.2"/>
+  <circle cx="490" cy="299" r="2.6" fill="#FDFCF9" stroke="#9A6B00" stroke-width="1.2"/>
+  <circle cx="505" cy="299" r="2.6" fill="#FDFCF9" stroke="#9A6B00" stroke-width="1.2"/>
+  <circle cx="520" cy="299" r="2.6" fill="#FDFCF9" stroke="#9A6B00" stroke-width="1.2"/>
+  <circle cx="535" cy="299" r="2.6" fill="#FDFCF9" stroke="#9A6B00" stroke-width="1.2"/>
+  <text x="412" y="274" class="lbl" text-anchor="middle">Parte 1 — Bojo Esq.</text>
+  <text x="412" y="289" class="lbl-sm" text-anchor="middle">(Row 1–8 • 79 sts)</text>
+
+  <!-- Parte 1 Direita: Bojo Horizontal Amarelo -->
+  <polygon points="794,214 572,284 572,314 794,384" fill="#FACC15" stroke="#A67400" stroke-width="2.4"/>
+  <line x1="580" y1="299" x2="784" y2="299" stroke="#9A6B00" stroke-width="1.4" stroke-dasharray="4,5"/>
+  <circle cx="585" cy="299" r="2.6" fill="#FDFCF9" stroke="#9A6B00" stroke-width="1.2"/>
+  <circle cx="600" cy="299" r="2.6" fill="#FDFCF9" stroke="#9A6B00" stroke-width="1.2"/>
+  <circle cx="615" cy="299" r="2.6" fill="#FDFCF9" stroke="#9A6B00" stroke-width="1.2"/>
+  <circle cx="630" cy="299" r="2.6" fill="#FDFCF9" stroke="#9A6B00" stroke-width="1.2"/>
+  <circle cx="645" cy="299" r="2.6" fill="#FDFCF9" stroke="#9A6B00" stroke-width="1.2"/>
+  <circle cx="660" cy="299" r="2.6" fill="#FDFCF9" stroke="#9A6B00" stroke-width="1.2"/>
+  <circle cx="675" cy="299" r="2.6" fill="#FDFCF9" stroke="#9A6B00" stroke-width="1.2"/>
+  <circle cx="690" cy="299" r="2.6" fill="#FDFCF9" stroke="#9A6B00" stroke-width="1.2"/>
+  <text x="708" y="274" class="lbl" text-anchor="middle">Parte 1 — Bojo Dir.</text>
+  <text x="708" y="289" class="lbl-sm" text-anchor="middle">(Row 1–8 • 79 sts)</text>
+
+  <!-- Parte 2: Ponte Central de União -->
+  <rect x="548" y="282" width="24" height="34" rx="4" fill="#EAB308" stroke="#854D0E" stroke-width="2.2"/>
+  <line x1="560" y1="246" x2="560" y2="278" stroke="#4B5563" stroke-width="1.2" marker-end="url(#arr)"/>
+  <text x="560" y="232" class="lbl" text-anchor="middle">Parte 2 — Ponte Central</text>
+  <text x="560" y="244" class="lbl-sm" text-anchor="middle">(4 sc × 4 carr. • 2 × 3 cm)</text>
+
+  <!-- Parte 3: Borda Inferior em V Invertido com 41 Pontos de Miçangas destacados -->
+  <polyline points="326,388 560,318 794,388" fill="none" stroke="#1F7A4C" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="326,388 560,318 794,388" fill="none" stroke="#FDFCF9" stroke-width="2" stroke-dasharray="3,8.5" stroke-linecap="round"/>
+
+  <!-- Ilustração esquemática dos fios de miçangas pendurados nos 41 pontos (efeito V Brasil) -->
+  <!-- Fios de referência (amostra visual simétrica saindo da borda verde) -->
+  <g stroke-width="2.4" stroke-linecap="round" opacity="0.72">
+    <!-- Esquerda (8 fios ilustrativos de 20) -->
+    <line x1="336" y1="388" x2="336" y2="496" stroke="#1F7A4C" stroke-dasharray="4,3"/>
+    <line x1="364" y1="380" x2="364" y2="488" stroke="#2CA25F" stroke-dasharray="4,3"/>
+    <line x1="392" y1="371" x2="392" y2="479" stroke="#1F7A4C" stroke-dasharray="4,3"/>
+    <line x1="420" y1="363" x2="420" y2="471" stroke="#2CA25F" stroke-dasharray="4,3"/>
+    <line x1="448" y1="354" x2="448" y2="462" stroke="#1F7A4C" stroke-dasharray="4,3"/>
+    <line x1="476" y1="346" x2="476" y2="454" stroke="#2CA25F" stroke-dasharray="4,3"/>
+    <line x1="504" y1="337" x2="504" y2="445" stroke="#1F7A4C" stroke-dasharray="4,3"/>
+    <line x1="532" y1="329" x2="532" y2="437" stroke="#2CA25F" stroke-dasharray="4,3"/>
+    <!-- Centro (ponto 21 de 41) -->
+    <line x1="560" y1="320" x2="560" y2="428" stroke="#1E56A0" stroke-dasharray="4,3"/>
+    <!-- Direita (8 fios ilustrativos de 20) -->
+    <line x1="588" y1="329" x2="588" y2="437" stroke="#2CA25F" stroke-dasharray="4,3"/>
+    <line x1="616" y1="337" x2="616" y2="445" stroke="#1F7A4C" stroke-dasharray="4,3"/>
+    <line x1="644" y1="346" x2="644" y2="454" stroke="#2CA25F" stroke-dasharray="4,3"/>
+    <line x1="672" y1="354" x2="672" y2="462" stroke="#1F7A4C" stroke-dasharray="4,3"/>
+    <line x1="700" y1="363" x2="700" y2="471" stroke="#2CA25F" stroke-dasharray="4,3"/>
+    <line x1="728" y1="371" x2="728" y2="479" stroke="#1F7A4C" stroke-dasharray="4,3"/>
+    <line x1="756" y1="380" x2="756" y2="488" stroke="#2CA25F" stroke-dasharray="4,3"/>
+    <line x1="784" y1="388" x2="784" y2="496" stroke="#1F7A4C" stroke-dasharray="4,3"/>
+  </g>
+  <!-- Pontinhas amarelas/brancas das franjas -->
+  <g fill="#F2C200" stroke="#A67C00" stroke-width="0.8">
+    <circle cx="336" cy="496" r="3"/><circle cx="364" cy="488" r="3"/><circle cx="392" cy="479" r="3"/>
+    <circle cx="420" cy="471" r="3"/><circle cx="448" cy="462" r="3"/><circle cx="476" cy="454" r="3"/>
+    <circle cx="504" cy="445" r="3"/><circle cx="532" cy="437" r="3"/><circle cx="560" cy="428" r="3.4"/>
+    <circle cx="588" cy="437" r="3"/><circle cx="616" cy="445" r="3"/><circle cx="644" cy="454" r="3"/>
+    <circle cx="672" cy="462" r="3"/><circle cx="700" cy="471" r="3"/><circle cx="728" cy="479" r="3"/>
+    <circle cx="756" cy="488" r="3"/><circle cx="784" cy="496" r="3"/>
+  </g>
+
+  <!-- Caixa explicativa da Borda de Miçangas -->
+  <rect x="382" y="458" width="356" height="46" rx="6" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="1.5"/>
+  <text x="560" y="476" class="lbl" text-anchor="middle" fill="#1F7A4C">Parte 3 — 39 Ilhós Prontos (ch-1 sp)</text>
+  <text x="560" y="493" class="lbl-sm" text-anchor="middle">19 sob Bojo Esq. + 1 Centro + 19 sob Bojo Dir. (~1 cm cada)</text>
+
+  <!-- Cotas de Dimensão (Tamanho P) -->
+  <!-- Largura Frontal Total = 38 cm -->
+  <line x1="326" y1="126" x2="794" y2="126" stroke="#4B5563" stroke-width="1.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <rect x="498" y="116" width="124" height="18" fill="#FAF8F3"/>
+  <text x="560" y="129" class="dim" text-anchor="middle">Frente: 38 cm</text>
+
+  <!-- Rótulo Alça Azul -->
+  <text x="206" y="168" class="lbl" text-anchor="middle" fill="#1E56A0">Parte 5 — Alça Azul (2×)</text>
+  <text x="206" y="183" class="lbl-sm" text-anchor="middle">92 ch + 92 sc (~46 × 0,8 cm)</text>
+
+  <!-- Altura Lateral do Bojo = 15 cm -->
+  <line x1="312" y1="214" x2="312" y2="384" stroke="#4B5563" stroke-width="1.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <rect x="284" y="236" width="44" height="16" rx="3" fill="#FAF8F3" opacity="0.92"/>
+  <text x="306" y="248" class="dim" text-anchor="middle">15 cm</text>
+
+  <!-- Comprimento da Aba = 12 cm -->
+  <line x1="182" y1="402" x2="326" y2="402" stroke="#4B5563" stroke-width="1.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="254" y="418" class="dim" text-anchor="middle">Aba: 12 cm</text>
+
+  <!-- Comprimento da Franja = 15-17 cm -->
+  <line x1="816" y1="388" x2="816" y2="496" stroke="#1F7A4C" stroke-width="1.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="826" y="446" class="dim" fill="#1F7A4C">Franja sugerida:</text>
+  <text x="826" y="462" class="dim" fill="#1F7A4C">15–17 cm / fio</text>
+
+  <!-- ==================== PAINEL INFERIOR ESQ: ZOOM CYC DA PARTE 3 ==================== -->
+  <rect x="24" y="534" width="548" height="240" rx="8" fill="#FAF8F3" stroke="#E2DCD0" stroke-width="1"/>
+  <text x="42" y="558" class="sec">2. ZOOM CYC — PARTE 3: BORDA DE ANCORAGEM PARA MIÇANGAS</text>
+  <text x="42" y="576" class="lbl-sm">Amostra de 11 pontos (repetição exata ao longo de todos os 79 pontos da barra inferior em V):</text>
+
+  <!-- Row 1: 11 sc (×) em amarelo ouro -->
+  <text x="46" y="618" class="code" fill="#A67400">Row 1</text>
+  <text x="46" y="631" class="lbl-sm">(79 sc)</text>
+  <g stroke="#B88000" stroke-width="2.2" stroke-linecap="round">
+    <line x1="115" y1="612" x2="125" y2="622"/><line x1="115" y1="622" x2="125" y2="612"/>
+    <line x1="155" y1="612" x2="165" y2="622"/><line x1="155" y1="622" x2="165" y2="612"/>
+    <line x1="195" y1="612" x2="205" y2="622"/><line x1="195" y1="622" x2="205" y2="612"/>
+    <line x1="235" y1="612" x2="245" y2="622"/><line x1="235" y1="622" x2="245" y2="612"/>
+    <line x1="275" y1="612" x2="285" y2="622"/><line x1="275" y1="622" x2="285" y2="612"/>
+    <line x1="315" y1="612" x2="325" y2="622"/><line x1="315" y1="622" x2="325" y2="612"/>
+    <line x1="355" y1="612" x2="365" y2="622"/><line x1="355" y1="622" x2="365" y2="612"/>
+    <line x1="395" y1="612" x2="405" y2="622"/><line x1="395" y1="622" x2="405" y2="612"/>
+    <line x1="435" y1="612" x2="445" y2="622"/><line x1="435" y1="622" x2="445" y2="612"/>
+    <line x1="475" y1="612" x2="485" y2="622"/><line x1="475" y1="622" x2="485" y2="612"/>
+    <line x1="515" y1="612" x2="525" y2="622"/><line x1="515" y1="622" x2="525" y2="612"/>
+  </g>
+
+  <!-- Row 2: 1 sc, (1 ch, sk 1, 1 sc) x 5 -->
+  <text x="46" y="660" class="code" fill="#1F7A4C">Row 2</text>
+  <text x="46" y="673" class="lbl-sm">(39× ch-1)</text>
+  <!-- sc nas posições ímpares: 120, 200, 280, 360, 440, 520 -->
+  <g stroke="#B88000" stroke-width="2.2" stroke-linecap="round">
+    <line x1="115" y1="652" x2="125" y2="662"/><line x1="115" y1="662" x2="125" y2="652"/>
+    <line x1="195" y1="652" x2="205" y2="662"/><line x1="195" y1="662" x2="205" y2="652"/>
+    <line x1="275" y1="652" x2="285" y2="662"/><line x1="275" y1="662" x2="285" y2="652"/>
+    <line x1="355" y1="652" x2="365" y2="662"/><line x1="355" y1="662" x2="365" y2="652"/>
+    <line x1="435" y1="652" x2="445" y2="662"/><line x1="435" y1="662" x2="445" y2="652"/>
+    <line x1="515" y1="652" x2="525" y2="662"/><line x1="515" y1="662" x2="525" y2="652"/>
+  </g>
+  <!-- ch-1 (ovais verdes destacadas) nas posições pares: 160, 240, 320, 400, 480 -->
+  <g fill="#E6F4EC" stroke="#1F7A4C" stroke-width="2.2">
+    <ellipse cx="160" cy="657" rx="11" ry="5.5"/>
+    <ellipse cx="240" cy="657" rx="11" ry="5.5"/>
+    <ellipse cx="320" cy="657" rx="11" ry="5.5"/>
+    <ellipse cx="400" cy="657" rx="11" ry="5.5"/>
+    <ellipse cx="480" cy="657" rx="11" ry="5.5"/>
+  </g>
+  <!-- Setas e bolinhas indicando onde prender os fios de miçangas -->
+  <g stroke="#1F7A4C" stroke-width="1.6" marker-end="url(#arr-g)">
+    <line x1="160" y1="698" x2="160" y2="670"/>
+    <line x1="240" y1="698" x2="240" y2="670"/>
+    <line x1="320" y1="698" x2="320" y2="670"/>
+    <line x1="400" y1="698" x2="400" y2="670"/>
+    <line x1="480" y1="698" x2="480" y2="670"/>
+  </g>
+  <text x="320" y="720" class="lbl" text-anchor="middle" fill="#1F7A4C">↑ Prender 1 fio de miçangas (nó laçada) em cada espaço ch-1 ↑</text>
+  <text x="320" y="738" class="lbl-sm" text-anchor="middle">Total: 39 espaços uniformes (sk 1 na base = ~1,0 cm de intervalo entre fios)</text>
+  <text x="320" y="756" class="code" text-anchor="middle">Row 2: 1 sc, (1 ch, sk 1, 1 sc) x 39 (79 sts)</text>
+
+  <!-- ==================== PAINEL INFERIOR DIR: MONTAGEM E MIÇANGAS ==================== -->
+  <rect x="588" y="534" width="508" height="240" rx="8" fill="#FAF8F3" stroke="#E2DCD0" stroke-width="1"/>
+  <text x="606" y="558" class="sec">3. ORDEM DE MONTAGEM E MAPA DE MIÇANGAS</text>
+
+  <text x="606" y="582" class="lbl">Sequência de Montagem das 5 Partes:</text>
+  <text x="606" y="601" class="lbl-sm">1. Teça os 2 Bojos Horizontais (Parte 1) e una os ápices no centro.</text>
+  <text x="606" y="618" class="lbl-sm">2. Envolva a junção central com a Ponte (Parte 2) costurando pelo avesso.</text>
+  <text x="606" y="635" class="lbl-sm">3. Teça a Borda Inferior (Parte 3) gerando os 39 espaços ch-1 prontos.</text>
+  <text x="606" y="652" class="lbl-sm">4. Levante as 2 Abas das Costas (Parte 4) nas laterais retas dos bojos.</text>
+  <text x="606" y="669" class="lbl-sm">5. Costure as 2 Alças Azuis (Parte 5), bloqueie a peça e aplique as miçangas.</text>
+
+  <line x1="606" y1="684" x2="1076" y2="684" stroke="#E2DCD0" stroke-width="1"/>
+  <text x="606" y="704" class="lbl">Paleta Sugerida por Fio (~27–30 miçangas 6 mm — Tema Brasil):</text>
+
+  <!-- Barra visual de sequência de miçangas por fio -->
+  <g transform="translate(606, 718)">
+    <circle cx="10" cy="10" r="7" fill="#1F7A4C" stroke="#14532D" stroke-width="1"/>
+    <circle cx="28" cy="10" r="7" fill="#2CA25F" stroke="#14532D" stroke-width="1"/>
+    <text x="42" y="14" class="lbl-sm">8–10× Verde</text>
+
+    <circle cx="132" cy="10" r="7" fill="#F3E8C8" stroke="#B89B5E" stroke-width="1"/>
+    <text x="144" y="14" class="lbl-sm">2–3× Cristal</text>
+
+    <circle cx="228" cy="10" r="7" fill="#3B5E3A" stroke="#1E3A1E" stroke-width="1"/>
+    <text x="240" y="14" class="lbl-sm">7–9× Musgo/Verde</text>
+
+    <circle cx="362" cy="10" r="7" fill="#F3E8C8" stroke="#B89B5E" stroke-width="1"/>
+    <text x="374" y="14" class="lbl-sm">2–3× Cristal</text>
+  </g>
+  <g transform="translate(606, 744)">
+    <circle cx="10" cy="10" r="7" fill="#1E56A0" stroke="#123666" stroke-width="1"/>
+    <text x="22" y="14" class="lbl-sm">3–4× Azul</text>
+
+    <circle cx="106" cy="10" r="7" fill="#1F7A4C" stroke="#14532D" stroke-width="1"/>
+    <text x="118" y="14" class="lbl-sm">2× Verde</text>
+
+    <circle cx="196" cy="10" r="7" fill="#F2C200" stroke="#A67C00" stroke-width="1"/>
+    <text x="208" y="14" class="lbl-sm">2× Amarelo</text>
+
+    <circle cx="298" cy="10" r="7" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.2"/>
+    <text x="310" y="14" class="lbl-sm">1× Branca (ponta c/ nó oculto)</text>
+  </g>
+
+  <!-- Rodapé -->
+  <line x1="0" y1="788" x2="1120" y2="788" stroke="#DFD9CC" stroke-width="1"/>
+  <text x="26" y="808" class="footer">Gerado por croche-ai • Esquema técnico vinculado à receita receitas/top_micanga/top_micanga.md (Tamanho P • Auditoria Nível 1 — 28/28 blocos).</text>
+</svg>

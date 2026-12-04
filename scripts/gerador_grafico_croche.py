@@ -181,6 +181,7 @@ class ParsedRound:
     color_group: int
     color_label: str
     declared_total: Optional[int] = None
+    part_heading: str = ""
 
     @property
     def total_produced(self) -> int:
@@ -384,6 +385,7 @@ def parse_recipe_file(text: str) -> Tuple[str, List[ParsedRound]]:
     rounds: List[ParsedRound] = []
     color_group = -1
     current_color_label = "Cor Principal"
+    current_part_heading = ""
     row_pattern = re.compile(
         r"^\s*((?:Carr\.?|Carreira|Volta|V\.?|Rnd\.?|Round|Row|R\.?)\s*(\d+)(?:\s*(?:a|até|to|-|–)\s*(\d+))?)\s*:\s*(.+)$",
         flags=re.IGNORECASE,
@@ -398,7 +400,8 @@ def parse_recipe_file(text: str) -> Tuple[str, List[ParsedRound]]:
         # Detecta mudança de parte / cor em subtítulos ### ou ####
         if line.startswith("###") or line.startswith("####"):
             heading_clean = line.lstrip("#").strip()
-            m_cor = re.search(r"(Cor\s+[A-Z][^)]*)", heading_clean, flags=re.IGNORECASE)
+            current_part_heading = heading_clean
+            m_cor = re.search(r"(Cor\s+[A-Z][^)—–]*)", heading_clean, flags=re.IGNORECASE)
             if m_cor:
                 color_group += 1
                 current_color_label = m_cor.group(1).strip(" ()—–-")
@@ -453,6 +456,7 @@ def parse_recipe_file(text: str) -> Tuple[str, List[ParsedRound]]:
                     color_group=color_group,
                     color_label=current_color_label,
                     declared_total=declared_total,
+                    part_heading=current_part_heading,
                 )
             )
 
@@ -779,7 +783,8 @@ def _layout_linear(
     badges: List[Tuple[int, Tuple[float, float], str]] = []
     prev_tops: List[Tuple[float, float]] = []
 
-    col_pitch = 26.0
+    max_sts = max((r.total_produced for r in rounds), default=10)
+    col_pitch = 24.0 if max_sts <= 26 else (18.0 if max_sts <= 42 else 14.0)
     y_cursor = 0.0
     max_half_w = 120.0
 
@@ -788,7 +793,7 @@ def _layout_linear(
         dom_h = _dominant_height(rnd)
         total_prod = max(1, rnd.total_produced)
         row_w = (total_prod - 1) * col_pitch
-        max_half_w = max(max_half_w, row_w / 2.0 + 40.0)
+        max_half_w = max(max_half_w, row_w / 2.0 + 44.0)
 
         # Carreiras ímpares (0, 2, ...): direita -> esquerda (←); pares: esquerda -> direita (→)
         rtl = (idx_r % 2 == 0)
@@ -826,7 +831,7 @@ def _layout_linear(
                 new_tops.append((x, y_top))
                 prod_i += 1
 
-        badge_x = (row_w / 2.0 + 22.0) if rtl else (-row_w / 2.0 - 22.0)
+        badge_x = (row_w / 2.0 + 24.0) if rtl else (-row_w / 2.0 - 24.0)
         badges.append((rnd.number, (badge_x, (y_base + y_top) / 2.0), color))
         prev_tops = new_tops
         y_cursor += dom_h + 6.0
@@ -840,6 +845,155 @@ def _layout_linear(
 
     half_h = y_cursor / 2.0 + 40.0
     return placed, badges, max_half_w, half_h
+
+
+def _layout_bojo(
+    rounds: List[ParsedRound],
+    palette: List[str],
+) -> Tuple[List[PlacedStitch], List[Tuple[int, Tuple[float, float], str]], float, float]:
+    """
+    Layout em U horizontal para bojos de top/biquíni / meia-borboleta:
+    - Espinha central de correntinhas na horizontal (x = 0 -> L_spine, y = 0)
+    - Borda lateral reta alinhada à esquerda (x = 0)
+    - Ápice com aumentos `(2 dc, 1 ch, 2 dc)` avançando para a direita ao longo de y = 0
+    - Braço superior (y < 0) e braço inferior (y > 0) abrindo simetricamente em leque triangular
+    """
+    placed: List[PlacedStitch] = []
+    badges: List[Tuple[int, Tuple[float, float], str]] = []
+
+    # Determina o tamanho exato da espinha central somando os pontos consumidos antes do ápice + 1 ponta
+    n_before_apex = 0
+    found_apex = False
+    for op in rounds[0].ops:
+        if "ch" in op.symbols:
+            found_apex = True
+            break
+        n_before_apex += op.consumed
+    n_spine = max(6, n_before_apex + 1) if found_apex else max(6, rounds[0].total_produced // 2)
+
+    spine_pitch = 13.5
+    l_spine = (n_spine - 1) * spine_pitch
+
+    # Desenha a correntinha central de fundação (espinha horizontal em y = 0)
+    spine_color = palette[rounds[0].color_group % len(palette)]
+    spine_pts: List[Tuple[float, float]] = []
+    for i in range(n_spine):
+        sx = i * spine_pitch
+        spine_pts.append((sx, 0.0))
+        placed.append(
+            PlacedStitch(
+                symbol="ch",
+                top=(sx, 0.0),
+                bases=[(sx, 0.0)],
+                color=spine_color,
+                round_num=0,
+                tangent_angle=0.0,
+            )
+        )
+
+    # Mapeia bases iniciais da Row 1 ao redor da espinha (braço inferior -> ponta -> braço superior)
+    prev_tops: List[Tuple[float, float]] = (
+        spine_pts[:-1] + [spine_pts[-1]] + list(reversed(spine_pts[:-1]))
+    )
+
+    dist_y = 0.0
+    x_apex = l_spine
+    max_x = l_spine
+    max_y = 40.0
+
+    for idx_r, rnd in enumerate(rounds):
+        color = palette[rnd.color_group % len(palette)]
+        dom_h = _dominant_height(rnd)
+        step = max(22.0, dom_h * 0.78)
+        dist_y += step
+        x_apex += step * 0.92
+        max_x = max(max_x, x_apex)
+        max_y = max(max_y, dist_y)
+
+        # Direção alternada em ida e volta:
+        # idx_r par (Row 1, 3, 5...): começa embaixo à esquerda -> vai ao ápice -> volta em cima à esquerda
+        # idx_r ímpar (Row 2, 4, 6...): começa em cima à esquerda -> vai ao ápice -> volta embaixo à esquerda
+        start_bottom = (idx_r % 2 == 0)
+
+        # Sequência de bases consumidas (invertida a cada carreira após Row 1 devido à virada)
+        base_seq = prev_tops if idx_r == 0 else list(reversed(prev_tops))
+
+        # Expande todos os símbolos produzidos nesta carreira junto com suas bases
+        flat_items: List[Tuple[str, List[Tuple[float, float]], bool]] = []
+        cursor = 0
+        for op in rnd.ops:
+            bases: List[Tuple[float, float]] = []
+            for _ in range(op.consumed):
+                bases.append(base_seq[cursor % len(base_seq)])
+                cursor += 1
+            for sym in op.symbols:
+                flat_items.append((sym, bases, op.is_cluster))
+
+        # Localiza o índice do ponto central do ápice (`ch`)
+        apex_idx = next((i for i, (s, _, _) in enumerate(flat_items) if s == "ch"), len(flat_items) // 2)
+        arm_a = flat_items[:apex_idx]
+        apex_item = flat_items[apex_idx]
+        arm_b = flat_items[apex_idx + 1 :]
+
+        # Pontos extremos dos braços superior e inferior desta carreira
+        p_bot_out = (0.0, dist_y)
+        p_top_out = (0.0, -dist_y)
+        # Recuo suave antes do ápice para os dois braços encontrarem o `ch` sem colidir
+        apex_gap_x = 13.0
+        apex_gap_y = 10.0
+        p_bot_in = (x_apex - apex_gap_x, apex_gap_y)
+        p_top_in = (x_apex - apex_gap_x, -apex_gap_y)
+
+        new_tops: List[Tuple[float, float]] = []
+
+        def _interp(p0: Tuple[float, float], p1: Tuple[float, float], n: int) -> List[Tuple[float, float]]:
+            if n <= 0:
+                return []
+            if n == 1:
+                return [((p0[0] + p1[0]) / 2.0, (p0[1] + p1[1]) / 2.0)]
+            return [
+                (p0[0] + (p1[0] - p0[0]) * (i / (n - 1)), p0[1] + (p1[1] - p0[1]) * (i / (n - 1)))
+                for i in range(n)
+            ]
+
+        if start_bottom:
+            pts_a = _interp(p_bot_out, p_bot_in, len(arm_a))
+            pts_b = _interp(p_top_in, p_top_out, len(arm_b))
+            badge_pos = (-22.0, dist_y - step * 0.45)
+        else:
+            pts_a = _interp(p_top_out, p_top_in, len(arm_a))
+            pts_b = _interp(p_bot_in, p_bot_out, len(arm_b))
+            badge_pos = (-22.0, -dist_y + step * 0.45)
+
+        all_coords = pts_a + [(x_apex, 0.0)] + pts_b
+        for (sym, bases, is_cl), (tx, ty) in zip(flat_items, all_coords):
+            tang = 90.0 if sym == "ch" else 0.0
+            placed.append(
+                PlacedStitch(
+                    symbol=sym,
+                    top=(tx, ty),
+                    bases=bases,
+                    color=color,
+                    round_num=rnd.number,
+                    tangent_angle=tang,
+                    is_cluster_member=is_cl,
+                )
+            )
+            new_tops.append((tx, ty))
+
+        badges.append((rnd.number, badge_pos, color))
+        prev_tops = new_tops
+
+    # Centraliza horizontalmente em torno de x = 0
+    x_shift = -max_x / 2.0
+    for st in placed:
+        st.top = (st.top[0] + x_shift, st.top[1])
+        st.bases = [(b[0] + x_shift, b[1]) for b in st.bases]
+    badges = [(n, (p[0] + x_shift, p[1]), c) for n, p, c in badges]
+
+    half_w = max_x / 2.0 + 48.0
+    half_h = max_y + 42.0
+    return placed, badges, half_w, half_h
 
 
 def _draw_symbol_svg(st: PlacedStitch) -> str:
@@ -996,19 +1150,10 @@ def render_svg(
 
     if effective_layout == "linear":
         placed, badges, half_w, half_h = _layout_linear(rounds, pal)
+    elif effective_layout == "bojo":
+        placed, badges, half_w, half_h = _layout_bojo(rounds, pal)
     else:
         placed, badges, half_w, half_h = _layout_radial_and_square(rounds, effective_layout, pal)
-
-    chart_w = max(560.0, half_w * 2.0 + 30.0)
-    chart_h = max(560.0, half_h * 2.0 + 30.0)
-    sidebar_w = 335.0
-    header_h = 72.0
-    footer_h = 34.0
-
-    total_w = chart_w + sidebar_w
-    total_h = header_h + chart_h + footer_h
-    cx = chart_w / 2.0
-    cy = header_h + chart_h / 2.0
 
     used_symbols: List[str] = []
     if any(r.is_magic_ring for r in rounds):
@@ -1016,6 +1161,18 @@ def render_svg(
     for sym_key in ["ch", "slst", "sc", "hdc", "dc", "tr", "dtr", "dec-sc", "dec-hdc", "dec-dc", "dec-tr", "dec3-sc"]:
         if any(st.symbol == sym_key for st in placed):
             used_symbols.append(sym_key)
+
+    sidebar_needed_h = 130.0 + len(used_symbols) * 31.0 + len(rounds) * 20.0 + 60.0
+    chart_w = max(560.0, half_w * 2.0 + 30.0)
+    chart_h = max(560.0, half_h * 2.0 + 30.0, sidebar_needed_h)
+    sidebar_w = 345.0
+    header_h = 72.0
+    footer_h = 34.0
+
+    total_w = chart_w + sidebar_w
+    total_h = header_h + chart_h + footer_h
+    cx = chart_w / 2.0
+    cy = header_h + chart_h / 2.0
 
     svg_parts: List[str] = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{total_w:.0f}" height="{total_h:.0f}" '
@@ -1101,7 +1258,10 @@ def render_svg(
 
     # Nota de direção
     sy += 10.0
-    if effective_layout != "linear":
+    if effective_layout == "bojo":
+        svg_parts.append(f'<text x="{sx:.0f}" y="{sy:.0f}" class="leg-desc">Sentido: ida e volta em U ao redor da correntinha.</text>')
+        svg_parts.append(f'<text x="{sx:.0f}" y="{sy + 15:.0f}" class="leg-desc">Borda reta (esq.) = lateral; ponta (dir.) = centro.</text>')
+    elif effective_layout != "linear":
         svg_parts.append(f'<text x="{sx:.0f}" y="{sy:.0f}" class="leg-desc">Sentido: anti-horário (padrão destro).</text>')
         svg_parts.append(f'<text x="{sx:.0f}" y="{sy + 15:.0f}" class="leg-desc">Início de cada volta: topo central (12h).</text>')
     else:
@@ -1154,9 +1314,21 @@ def build_cli() -> argparse.ArgumentParser:
     )
     parser.add_argument(
         "--layout",
-        choices=["auto", "circular", "quadrado", "linear"],
+        choices=["auto", "circular", "quadrado", "linear", "bojo"],
         default="auto",
         help="Modo de disposição geométrica (padrão: auto)",
+    )
+    parser.add_argument(
+        "--parte",
+        type=str,
+        default=None,
+        help="Filtra apenas uma parte específica da receita pelo subtítulo (ex.: 'Parte 1')",
+    )
+    parser.add_argument(
+        "--max-carreiras",
+        type=int,
+        default=None,
+        help="Limita o número de voltas/carreiras desenhadas (útil para omitir repetições longas de alças)",
     )
     parser.add_argument(
         "--cores",
@@ -1188,6 +1360,22 @@ def main() -> None:
 
     text = args.receita.read_text(encoding="utf-8")
     parsed_title, rounds = parse_recipe_file(text)
+    if args.parte:
+        termo = args.parte.strip().lower()
+        rounds = [r for r in rounds if termo in r.part_heading.lower()]
+        if not rounds:
+            print(f"Erro: nenhuma carreira encontrada para o filtro --parte '{args.parte}'.", file=sys.stderr)
+            sys.exit(1)
+        # Reindexa grupos de cor a partir de 0 para o recorte
+        seen_groups: Dict[int, int] = {}
+        for r in rounds:
+            if r.color_group not in seen_groups:
+                seen_groups[r.color_group] = len(seen_groups)
+            r.color_group = seen_groups[r.color_group]
+
+    if args.max_carreiras and args.max_carreiras > 0:
+        rounds = rounds[: args.max_carreiras]
+
     title = args.titulo or parsed_title
 
     palette = None
