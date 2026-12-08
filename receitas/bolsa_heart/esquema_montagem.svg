@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="820" viewBox="0 0 1160 820">
+  <defs>
+    <style>
+      .title { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #232527; }
+      .subtitle { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 12px; fill: #5E646B; }
+      .sec { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #232527; letter-spacing: 0.4px; }
+      .panel-title { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #232527; }
+      .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 11.5px; font-weight: 700; fill: #2B2D2F; }
+      .lbl-sm { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 10.8px; fill: #4A5056; }
+      .dim { font-family: "DejaVu Sans Mono", monospace; font-size: 10.8px; font-weight: 700; fill: #374151; }
+      .badge-a { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #7A1116; }
+      .badge-b { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #FDFCF9; }
+      .footer { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 10.5px; fill: #6C727A; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#4B5563"/>
+    </marker>
+  </defs>
+<rect width="1160" height="820" fill="#FDFCF9"/>
+<rect x="0" y="0" width="1160" height="72" fill="#F4F1EA"/>
+<line x1="0" y1="72" x2="1160" y2="72" stroke="#DFD9CC" stroke-width="1"/>
+<text x="26" y="33" class="title">Esquema de Montagem — Bolsa Tote Coração Xadrez (18 Módulos)</text>
+<text x="26" y="54" class="subtitle">Círculo Barroco Maxcolor 4/6 (Tex 885) • Agulha 4.0 mm • 10 Módulos A (Coração) + 8 Módulos B (Sólido)</text>
+<rect x="24" y="88" width="1112" height="506" rx="8" fill="#FAF8F3" stroke="#E2DCD0" stroke-width="1"/>
+<text x="42" y="112" class="sec">1. DISPOSIÇÃO XADREZ DOS PAINÉIS (FRENTE E VERSO IGUAIS — 3×3 CADA LADO)</text>
+<text x="264.0" y="140.0" class="panel-title" text-anchor="middle">FRENTE (3 × 3)</text>
+<text x="264.0" y="157.0" class="lbl-sm" text-anchor="middle">5× Módulo A (Coração) + 4× Módulo B (Sólido)</text>
+<path d="M 168.0 236.0 C 178.0 162.0, 350.0 162.0, 360.0 236.0" fill="none" stroke="#B81D24" stroke-width="14" stroke-linecap="butt"/>
+<path d="M 168.0 236.0 C 178.0 162.0, 350.0 162.0, 360.0 236.0" fill="none" stroke="#7A1116" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="264.0" y="222.0" class="dim" text-anchor="middle">Alça: 60 × 4,5 cm</text>
+<text x="264.0" y="232.0" class="lbl-sm" text-anchor="middle">(Row 1–103 • 6 sc)</text>
+<rect x="120.0" y="236.0" width="288.0" height="12" fill="#A5181F" stroke="#7A1116" stroke-width="1.3"/>
+<rect x="120.0" y="248.0" width="96.0" height="96.0" fill="#F6EFE4" stroke="#B7A994" stroke-width="1.6"/>
+<rect x="129.0" y="257.0" width="78.0" height="78.0" fill="none" stroke="#DFD3C0" stroke-width="1.0" stroke-dasharray="3,2"/>
+<path d="M 168.0 316.9 C 156.2 309.8, 142.0 299.2, 142.0 287.4 C 142.0 277.9, 153.8 274.4, 162.1 280.3 C 165.6 282.7, 168.0 287.4, 168.0 288.6 C 168.0 287.4, 170.4 282.7, 173.9 280.3 C 182.2 274.4, 194.0 277.9, 194.0 287.4 C 194.0 299.2, 179.8 309.8, 168.0 316.9 Z" fill="#B81D24" stroke="#8C141A" stroke-width="1.0"/>
+<text x="208.0" y="337.0" class="badge-a" text-anchor="end">A</text>
+<rect x="216.0" y="248.0" width="96.0" height="96.0" fill="#B81D24" stroke="#7A1116" stroke-width="1.6"/>
+<rect x="226.0" y="258.0" width="76.0" height="76.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<rect x="236.0" y="268.0" width="56.0" height="56.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<rect x="246.0" y="278.0" width="36.0" height="36.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<text x="304.0" y="337.0" class="badge-b" text-anchor="end">B</text>
+<rect x="312.0" y="248.0" width="96.0" height="96.0" fill="#F6EFE4" stroke="#B7A994" stroke-width="1.6"/>
+<rect x="321.0" y="257.0" width="78.0" height="78.0" fill="none" stroke="#DFD3C0" stroke-width="1.0" stroke-dasharray="3,2"/>
+<path d="M 360.0 316.9 C 348.2 309.8, 334.0 299.2, 334.0 287.4 C 334.0 277.9, 345.8 274.4, 354.1 280.3 C 357.6 282.7, 360.0 287.4, 360.0 288.6 C 360.0 287.4, 362.4 282.7, 365.9 280.3 C 374.2 274.4, 386.0 277.9, 386.0 287.4 C 386.0 299.2, 371.8 309.8, 360.0 316.9 Z" fill="#B81D24" stroke="#8C141A" stroke-width="1.0"/>
+<text x="400.0" y="337.0" class="badge-a" text-anchor="end">A</text>
+<rect x="120.0" y="344.0" width="96.0" height="96.0" fill="#B81D24" stroke="#7A1116" stroke-width="1.6"/>
+<rect x="130.0" y="354.0" width="76.0" height="76.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<rect x="140.0" y="364.0" width="56.0" height="56.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<rect x="150.0" y="374.0" width="36.0" height="36.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<text x="208.0" y="433.0" class="badge-b" text-anchor="end">B</text>
+<rect x="216.0" y="344.0" width="96.0" height="96.0" fill="#F6EFE4" stroke="#B7A994" stroke-width="1.6"/>
+<rect x="225.0" y="353.0" width="78.0" height="78.0" fill="none" stroke="#DFD3C0" stroke-width="1.0" stroke-dasharray="3,2"/>
+<path d="M 264.0 412.9 C 252.2 405.8, 238.0 395.2, 238.0 383.4 C 238.0 373.9, 249.8 370.4, 258.1 376.3 C 261.6 378.7, 264.0 383.4, 264.0 384.6 C 264.0 383.4, 266.4 378.7, 269.9 376.3 C 278.2 370.4, 290.0 373.9, 290.0 383.4 C 290.0 395.2, 275.8 405.8, 264.0 412.9 Z" fill="#B81D24" stroke="#8C141A" stroke-width="1.0"/>
+<text x="304.0" y="433.0" class="badge-a" text-anchor="end">A</text>
+<rect x="312.0" y="344.0" width="96.0" height="96.0" fill="#B81D24" stroke="#7A1116" stroke-width="1.6"/>
+<rect x="322.0" y="354.0" width="76.0" height="76.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<rect x="332.0" y="364.0" width="56.0" height="56.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<rect x="342.0" y="374.0" width="36.0" height="36.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<text x="400.0" y="433.0" class="badge-b" text-anchor="end">B</text>
+<rect x="120.0" y="440.0" width="96.0" height="96.0" fill="#F6EFE4" stroke="#B7A994" stroke-width="1.6"/>
+<rect x="129.0" y="449.0" width="78.0" height="78.0" fill="none" stroke="#DFD3C0" stroke-width="1.0" stroke-dasharray="3,2"/>
+<path d="M 168.0 508.9 C 156.2 501.8, 142.0 491.2, 142.0 479.4 C 142.0 469.9, 153.8 466.4, 162.1 472.3 C 165.6 474.7, 168.0 479.4, 168.0 480.6 C 168.0 479.4, 170.4 474.7, 173.9 472.3 C 182.2 466.4, 194.0 469.9, 194.0 479.4 C 194.0 491.2, 179.8 501.8, 168.0 508.9 Z" fill="#B81D24" stroke="#8C141A" stroke-width="1.0"/>
+<text x="208.0" y="529.0" class="badge-a" text-anchor="end">A</text>
+<rect x="216.0" y="440.0" width="96.0" height="96.0" fill="#B81D24" stroke="#7A1116" stroke-width="1.6"/>
+<rect x="226.0" y="450.0" width="76.0" height="76.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<rect x="236.0" y="460.0" width="56.0" height="56.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<rect x="246.0" y="470.0" width="36.0" height="36.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<text x="304.0" y="529.0" class="badge-b" text-anchor="end">B</text>
+<rect x="312.0" y="440.0" width="96.0" height="96.0" fill="#F6EFE4" stroke="#B7A994" stroke-width="1.6"/>
+<rect x="321.0" y="449.0" width="78.0" height="78.0" fill="none" stroke="#DFD3C0" stroke-width="1.0" stroke-dasharray="3,2"/>
+<path d="M 360.0 508.9 C 348.2 501.8, 334.0 491.2, 334.0 479.4 C 334.0 469.9, 345.8 466.4, 354.1 472.3 C 357.6 474.7, 360.0 479.4, 360.0 480.6 C 360.0 479.4, 362.4 474.7, 365.9 472.3 C 374.2 466.4, 386.0 469.9, 386.0 479.4 C 386.0 491.2, 371.8 501.8, 360.0 508.9 Z" fill="#B81D24" stroke="#8C141A" stroke-width="1.0"/>
+<text x="400.0" y="529.0" class="badge-a" text-anchor="end">A</text>
+<line x1="216.0" y1="248.0" x2="216.0" y2="536.0" stroke="#5E1014" stroke-width="1.2" stroke-dasharray="3,2"/>
+<line x1="120.0" y1="344.0" x2="408.0" y2="344.0" stroke="#5E1014" stroke-width="1.2" stroke-dasharray="3,2"/>
+<line x1="312.0" y1="248.0" x2="312.0" y2="536.0" stroke="#5E1014" stroke-width="1.2" stroke-dasharray="3,2"/>
+<line x1="120.0" y1="440.0" x2="408.0" y2="440.0" stroke="#5E1014" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="876.0" y="140.0" class="panel-title" text-anchor="middle">VERSO / COSTAS (3 × 3 — IGUAL À FRENTE)</text>
+<text x="876.0" y="157.0" class="lbl-sm" text-anchor="middle">5× Módulo A (Coração) + 4× Módulo B (Sólido)</text>
+<path d="M 780.0 236.0 C 790.0 162.0, 962.0 162.0, 972.0 236.0" fill="none" stroke="#B81D24" stroke-width="14" stroke-linecap="butt"/>
+<path d="M 780.0 236.0 C 790.0 162.0, 962.0 162.0, 972.0 236.0" fill="none" stroke="#7A1116" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="876.0" y="222.0" class="dim" text-anchor="middle">Alça: 60 × 4,5 cm</text>
+<text x="876.0" y="232.0" class="lbl-sm" text-anchor="middle">(Row 1–103 • 6 sc)</text>
+<rect x="732.0" y="236.0" width="288.0" height="12" fill="#A5181F" stroke="#7A1116" stroke-width="1.3"/>
+<rect x="732.0" y="248.0" width="96.0" height="96.0" fill="#F6EFE4" stroke="#B7A994" stroke-width="1.6"/>
+<rect x="741.0" y="257.0" width="78.0" height="78.0" fill="none" stroke="#DFD3C0" stroke-width="1.0" stroke-dasharray="3,2"/>
+<path d="M 780.0 316.9 C 768.2 309.8, 754.0 299.2, 754.0 287.4 C 754.0 277.9, 765.8 274.4, 774.1 280.3 C 777.6 282.7, 780.0 287.4, 780.0 288.6 C 780.0 287.4, 782.4 282.7, 785.9 280.3 C 794.2 274.4, 806.0 277.9, 806.0 287.4 C 806.0 299.2, 791.8 309.8, 780.0 316.9 Z" fill="#B81D24" stroke="#8C141A" stroke-width="1.0"/>
+<text x="820.0" y="337.0" class="badge-a" text-anchor="end">A</text>
+<rect x="828.0" y="248.0" width="96.0" height="96.0" fill="#B81D24" stroke="#7A1116" stroke-width="1.6"/>
+<rect x="838.0" y="258.0" width="76.0" height="76.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<rect x="848.0" y="268.0" width="56.0" height="56.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<rect x="858.0" y="278.0" width="36.0" height="36.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<text x="916.0" y="337.0" class="badge-b" text-anchor="end">B</text>
+<rect x="924.0" y="248.0" width="96.0" height="96.0" fill="#F6EFE4" stroke="#B7A994" stroke-width="1.6"/>
+<rect x="933.0" y="257.0" width="78.0" height="78.0" fill="none" stroke="#DFD3C0" stroke-width="1.0" stroke-dasharray="3,2"/>
+<path d="M 972.0 316.9 C 960.2 309.8, 946.0 299.2, 946.0 287.4 C 946.0 277.9, 957.8 274.4, 966.1 280.3 C 969.6 282.7, 972.0 287.4, 972.0 288.6 C 972.0 287.4, 974.4 282.7, 977.9 280.3 C 986.2 274.4, 998.0 277.9, 998.0 287.4 C 998.0 299.2, 983.8 309.8, 972.0 316.9 Z" fill="#B81D24" stroke="#8C141A" stroke-width="1.0"/>
+<text x="1012.0" y="337.0" class="badge-a" text-anchor="end">A</text>
+<rect x="732.0" y="344.0" width="96.0" height="96.0" fill="#B81D24" stroke="#7A1116" stroke-width="1.6"/>
+<rect x="742.0" y="354.0" width="76.0" height="76.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<rect x="752.0" y="364.0" width="56.0" height="56.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<rect x="762.0" y="374.0" width="36.0" height="36.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<text x="820.0" y="433.0" class="badge-b" text-anchor="end">B</text>
+<rect x="828.0" y="344.0" width="96.0" height="96.0" fill="#F6EFE4" stroke="#B7A994" stroke-width="1.6"/>
+<rect x="837.0" y="353.0" width="78.0" height="78.0" fill="none" stroke="#DFD3C0" stroke-width="1.0" stroke-dasharray="3,2"/>
+<path d="M 876.0 412.9 C 864.2 405.8, 850.0 395.2, 850.0 383.4 C 850.0 373.9, 861.8 370.4, 870.1 376.3 C 873.6 378.7, 876.0 383.4, 876.0 384.6 C 876.0 383.4, 878.4 378.7, 881.9 376.3 C 890.2 370.4, 902.0 373.9, 902.0 383.4 C 902.0 395.2, 887.8 405.8, 876.0 412.9 Z" fill="#B81D24" stroke="#8C141A" stroke-width="1.0"/>
+<text x="916.0" y="433.0" class="badge-a" text-anchor="end">A</text>
+<rect x="924.0" y="344.0" width="96.0" height="96.0" fill="#B81D24" stroke="#7A1116" stroke-width="1.6"/>
+<rect x="934.0" y="354.0" width="76.0" height="76.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<rect x="944.0" y="364.0" width="56.0" height="56.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<rect x="954.0" y="374.0" width="36.0" height="36.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<text x="1012.0" y="433.0" class="badge-b" text-anchor="end">B</text>
+<rect x="732.0" y="440.0" width="96.0" height="96.0" fill="#F6EFE4" stroke="#B7A994" stroke-width="1.6"/>
+<rect x="741.0" y="449.0" width="78.0" height="78.0" fill="none" stroke="#DFD3C0" stroke-width="1.0" stroke-dasharray="3,2"/>
+<path d="M 780.0 508.9 C 768.2 501.8, 754.0 491.2, 754.0 479.4 C 754.0 469.9, 765.8 466.4, 774.1 472.3 C 777.6 474.7, 780.0 479.4, 780.0 480.6 C 780.0 479.4, 782.4 474.7, 785.9 472.3 C 794.2 466.4, 806.0 469.9, 806.0 479.4 C 806.0 491.2, 791.8 501.8, 780.0 508.9 Z" fill="#B81D24" stroke="#8C141A" stroke-width="1.0"/>
+<text x="820.0" y="529.0" class="badge-a" text-anchor="end">A</text>
+<rect x="828.0" y="440.0" width="96.0" height="96.0" fill="#B81D24" stroke="#7A1116" stroke-width="1.6"/>
+<rect x="838.0" y="450.0" width="76.0" height="76.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<rect x="848.0" y="460.0" width="56.0" height="56.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<rect x="858.0" y="470.0" width="36.0" height="36.0" fill="none" stroke="#9B161C" stroke-width="1.0" stroke-dasharray="3,2"/>
+<text x="916.0" y="529.0" class="badge-b" text-anchor="end">B</text>
+<rect x="924.0" y="440.0" width="96.0" height="96.0" fill="#F6EFE4" stroke="#B7A994" stroke-width="1.6"/>
+<rect x="933.0" y="449.0" width="78.0" height="78.0" fill="none" stroke="#DFD3C0" stroke-width="1.0" stroke-dasharray="3,2"/>
+<path d="M 972.0 508.9 C 960.2 501.8, 946.0 491.2, 946.0 479.4 C 946.0 469.9, 957.8 466.4, 966.1 472.3 C 969.6 474.7, 972.0 479.4, 972.0 480.6 C 972.0 479.4, 974.4 474.7, 977.9 472.3 C 986.2 466.4, 998.0 469.9, 998.0 479.4 C 998.0 491.2, 983.8 501.8, 972.0 508.9 Z" fill="#B81D24" stroke="#8C141A" stroke-width="1.0"/>
+<text x="1012.0" y="529.0" class="badge-a" text-anchor="end">A</text>
+<line x1="828.0" y1="248.0" x2="828.0" y2="536.0" stroke="#5E1014" stroke-width="1.2" stroke-dasharray="3,2"/>
+<line x1="732.0" y1="344.0" x2="1020.0" y2="344.0" stroke="#5E1014" stroke-width="1.2" stroke-dasharray="3,2"/>
+<line x1="924.0" y1="248.0" x2="924.0" y2="536.0" stroke="#5E1014" stroke-width="1.2" stroke-dasharray="3,2"/>
+<line x1="732.0" y1="440.0" x2="1020.0" y2="440.0" stroke="#5E1014" stroke-width="1.2" stroke-dasharray="3,2"/>
+<line x1="94.0" y1="236.0" x2="94.0" y2="536.0" stroke="#4B5563" stroke-width="1.3" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="86.0" y="392.0" class="dim" text-anchor="middle" transform="rotate(-90 86.0 392.0)">36,0 cm (c/ borda)</text>
+<line x1="120.0" y1="558.0" x2="408.0" y2="558.0" stroke="#4B5563" stroke-width="1.3" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="264.0" y="576.0" class="dim" text-anchor="middle">34,5 cm (3 × 11,5 cm)</text>
+<line x1="924.0" y1="558.0" x2="1020.0" y2="558.0" stroke="#4B5563" stroke-width="1.3" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="972.0" y="576.0" class="dim" text-anchor="middle">11,5 cm (18 sts)</text>
+<rect x="442" y="248" width="256" height="252" rx="6" fill="#F4F1EA" stroke="#DFD9CC" stroke-width="1"/>
+<text x="570.0" y="272" class="lbl" text-anchor="middle">ENCAIXE DE COSTURA</text>
+<text x="570.0" y="294" class="lbl-sm" text-anchor="middle">Posicione Frente e Verso</text>
+<text x="570.0" y="310" class="lbl-sm" text-anchor="middle">direito contra direito:</text>
+<line x1="460" y1="323" x2="680" y2="323" stroke="#DFD9CC" stroke-width="1"/>
+<text x="570.0" y="343" class="lbl-sm" text-anchor="middle">• Lateral Esq.: A–B–A encosta em A–B–A</text>
+<text x="570.0" y="362" class="lbl-sm" text-anchor="middle">• Lateral Dir.: A–B–A encosta em A–B–A</text>
+<text x="570.0" y="381" class="lbl-sm" text-anchor="middle">• Fundo: A–B–A encosta em A–B–A</text>
+<line x1="460" y1="395" x2="680" y2="395" stroke="#DFD9CC" stroke-width="1"/>
+<text x="570.0" y="415" class="lbl" text-anchor="middle">Costura Invisível (Validada)</text>
+<text x="570.0" y="432" class="lbl-sm" text-anchor="middle">A–A em Branco/Cru • B–B em Vermelho</text>
+<text x="570.0" y="454" class="lbl-sm" text-anchor="middle">Alça: 6 pts centrais de cada A sup.</text>
+<text x="570.0" y="480" class="dim" text-anchor="middle">Boca: 108 sc (2 Rnds)</text>
+<line x1="414" y1="372" x2="440" y2="372" stroke="#4B5563" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="726" y1="372" x2="700" y2="372" stroke="#4B5563" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="828.0" y="574.0" class="lbl-sm" text-anchor="middle">União em BLO (18 pts/lado)</text>
+<rect x="24" y="610" width="1112" height="162" rx="8" fill="#FAF8F3" stroke="#E2DCD0" stroke-width="1"/>
+<text x="42" y="635" class="sec">2. RESUMO DOS MÓDULOS, DADOS REAIS DO PROTÓTIPO E LISTA DE MATERIAIS (+20%)</text>
+<rect x="42" y="652" width="20" height="20" fill="#F6EFE4" stroke="#B7A994" stroke-width="1.2"/>
+<text x="52" y="666" class="badge-a" text-anchor="middle">A</text>
+<text x="72" y="665" class="lbl">Módulo A — Quadrado Coração (10 unidades)</text>
+<text x="72" y="681" class="lbl-sm">Rnd 1–2 (Cor A) + Rnd 3–5 (Cor B) • 72 sts (18/lado)</text>
+<rect x="42" y="700" width="20" height="20" fill="#B81D24" stroke="#7A1116" stroke-width="1.2"/>
+<text x="52" y="714" class="badge-b" text-anchor="middle">B</text>
+<text x="72" y="713" class="lbl">Módulo B — Quadrado Sólido (8 unidades)</text>
+<text x="72" y="729" class="lbl-sm">Rnd 1–5 (Cor A) • 72 sts (18/lado) • Mesma altura que A</text>
+<text x="42" y="754" class="dim">Total: 18 módulos (11,5 × 11,5 cm pós-bloqueio)</text>
+<line x1="426" y1="648" x2="426" y2="756" stroke="#DFD9CC" stroke-width="1"/>
+<text x="444" y="665" class="lbl">Fio Recomendado: Círculo Barroco Maxcolor 4/6</text>
+<text x="444" y="683" class="lbl-sm">100% Algodão • Tex 885 • Novelo padrão: 200 g / 226 m</text>
+<text x="444" y="703" class="lbl">Agulha: 4.0 mm (COMPATÍVEL • faixa 3.5 a 5.0 mm)</text>
+<text x="444" y="721" class="lbl-sm">Amostra base: 15 dc × 8 carr. = 10 × 10 cm | 15 sc × 17 carr.</text>
+<text x="444" y="741" class="lbl-sm">Equivalente: EuroRoma Barbante nº 6 (Tex 984 • 600 g / 610 m)</text>
+<line x1="806" y1="648" x2="806" y2="756" stroke="#DFD9CC" stroke-width="1"/>
+<text x="826" y="665" class="lbl">Lista de Compras (+20% • Peça: 427 g):</text>
+<circle cx="834" cy="686" r="6" fill="#B81D24"/>
+<text x="848" y="690" class="lbl">Cor A (Vermelho): ~270 g → 2 novelos</text>
+<text x="848" y="705" class="lbl-sm">(366,1 m c/ +20% • 400 g / 452 m)</text>
+<circle cx="834" cy="726" r="6" fill="#F6EFE4" stroke="#B7A994" stroke-width="1.2"/>
+<text x="848" y="730" class="lbl">Cor B (Branco/Cru): ~100 g → 1 novelo</text>
+<text x="848" y="745" class="lbl-sm">(135,6 m c/ +20% • 200 g / 226 m)</text>
+<line x1="0" y1="786" x2="1160" y2="786" stroke="#DFD9CC" stroke-width="1"/>
+<text x="26" y="808" class="footer">Gerado por croche-ai • Esquema sincronizado com receitas/bolsa_heart/bolsa_heart.md (Nível 3 — Prototipada e Validada).</text>
+</svg>
